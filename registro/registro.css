@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    height: 100vh;
+    font-family: "Quicksand", system-ui;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)),
+        url(imagen/fondocuenta2.avif);
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;  
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header {
+    height: 30%;
+    font-family: "Quicksand", sans-serif;
+}
+
+.menu{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float:left;
+    top:20px;
+    left: 250px;
+}
+
+.menu .navbar ul li a{
+    font-size: 18px;
+    padding: 20px;
+    color: #efe9e6;
+    display:block;
+    font-weight: 600;
+}
+.menu .navbar ul li a:hover{
+    color: #CE967B;
+}
+
+#menu {
+    display: none;
+}
+
+.menu.icono {
+    width: 25px;
+}
+
+.menu.label {
+    cursor:pointer;
+    display: none;
+}
+
+.header-content {
+    text-align: center;
+}
+.header-content h1 {
+    font-size: 70px;
+    line-height: 80%;
+    color: #F9FAFC;
+    text-transform: uppercase;
+    margin-bottom: 35px;
+}
+
+.header-content p {
+    font-size: 16px;
+    color: #c5c5c5;
+    padding: 0 25px;
+    margin-bottom: 25px;
+}
+
+.fomrmulario{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    background: white;
+    border-radius: 10%;
+}
+.fomrmulario h1{
+    text-align: center;
+    padding: 0 0 30px 0;
+    border-bottom: 1px solid silver;
+}
+.fomrmulario form{
+    padding: 0 40px;
+    box-sizing: border-box;
+}
+
+.form{
+    margin: auto;
+    background-color: rgba(252, 248, 248, 0.822);
+    border-radius: 10px;
+    padding: 20px;
+    border-top-left-radius: solid #fdfdfd;
+    text-align: center;
+}
+
+input{
+    border: none;
+    background-color: transparent;
+    border-bottom: 1px #483a32 solid;
+    text-align: center;
+    height: 30px;
+    font-size: 18px;
+    margin-top: 5%;
+}
+
+input[type="submit"]{
+    background-color: #9a735f;
+    color: aliceblue;
+    border: 1px #ebdad2;
+    width: 100%;
+    height: 30px;
+    border-radius: 25px;
+    font-size: 18px;
+    cursor: pointer;
+    outline: none;
+    text-transform: uppercase;
+    margin-top: 10%;
+    margin-bottom: 10%;
+}
+input[type="submit"]:hover{
+    background-color: #CE967B;
+}
+.recordar{
+    font-size: 15px;
+    color: black;
+    margin-top: 5%;
+}
+.recordar:hover{
+    color: blue;
+}
+input:focus{
+    outline: none;
+}
+

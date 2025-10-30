@@ -1,0 +1,441 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css");
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body{
+    height: 100vh;
+    font-family: "Quicksand", system-ui;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    height: 30%;
+    font-family: "Quicksand", sans-serif;
+    background-image: linear-gradient(
+        rgba(13, 9, 26, 0.651),
+        rgba(43, 39, 53, 0.479)),
+        url(../requisitos/imagen/vacunas-perros-cachorros.jpg);
+        background-position: center bottom;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;  
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+.menu{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    height: 200px;
+}
+
+.menu .navbar ul li {
+    position: relative;
+    float:left;
+    top: -50px;;
+    left: 250px;
+}
+
+.menu .navbar ul li a{
+    font-size: 18px;
+    padding: 20px;
+    color: #FFFDFC;
+    display:block;
+    font-weight: 600;
+}
+.menu .navbar ul li a:hover{
+    color: #CE967B;
+}
+
+#menu {
+    display: none;
+}
+
+.menu.icono {
+    width: 25px;
+}
+
+.menu.label {
+    cursor:pointer;
+    display: none;
+}
+--------------------------------------------------------------------------------
+.container {
+    display:grid;
+    padding:20px;
+    gap:10px;
+    width: 1000px;
+}
+
+
+
+.box-info {
+
+    color:#fff;
+    display:0;
+    flex-direction: column;
+    gap:50px;
+    bottom: 700px;
+    margin-left: 20%;
+    margin-right: 20%;
+
+}
+
+.box-info > h1 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.data {
+    
+    flex-direction: column;
+    text-align: center;
+}
+
+.data > p {
+    font-size: 1rem;
+}
+
+.data > p > i {
+    color:#519189;
+    margin-right: 10px;
+    
+}
+
+
+
+.links {
+    display:flex;
+    gap:15px;
+}
+
+.links > a {
+    text-decoration: none;
+    width: 40px;
+    height: 40px;
+    background: #519189;
+    text-align: center;
+    transition: .1s;
+}
+
+.links > a > i {
+    color:#fff;
+    line-height: 40px;
+    font-size: 20px;
+}
+
+form {
+
+    display:flex;
+    flex-direction: column;
+    text-align: center;
+    gap:15px;
+}
+
+.input-box {
+    position:relative;
+}
+
+.input-box > input {
+    width: 100%;
+    height: 40px;
+    padding: 0 10px;
+    outline:none;
+    background: rgba(255 255 255 / .1);
+    border:3px solid transparent;
+    letter-spacing: 1px;
+    transition:.3s;
+    color:#fff;
+    
+}
+
+.input-box > input::placeholder,
+.input-box > textarea::placeholder {
+    color:#a3a3a3;
+    
+}
+
+.input-box > input:focus::placeholder,
+.input-box > textarea:focus::placeholder {
+    color:transparent;
+}
+
+.input-box > input:focus,
+.input-box > textarea:focus {
+    border-bottom:3px solid #519189;
+    animation: shake .2s;
+}
+
+.input-box > textarea {
+    width: 100%;
+    height: 130px;
+    padding: 10px;
+    background: rgba(255 255 255 / .1);
+    border:3px solid transparent;
+    letter-spacing: 1px;
+    outline: none;
+    transition:.3s;
+    color:#fff;
+    letter-spacing: 1.5px;
+}
+
+
+.input-box > i {
+    position:absolute;
+    top:50%;
+    transform: translateY(-50%);
+    right: 10px;
+    color:rgba(255 255 255 / .3);
+    transition: .3s;
+}
+
+.input-box > input:focus ~ i {
+    color:#519189;
+}
+
+form > button {
+    width: 720px;
+    padding: 10px;
+    outline: none;
+    background: #519189;
+    color:#fff;
+    border:none;
+    transition: .1s;
+    cursor: pointer;
+    font-size: 1rem;
+    border-radius: 20px;
+    
+}
+
+form > button:hover,
+.links > a:hover {
+    background: rgb(109, 207, 194);
+}
+p{
+    margin-bottom: 30px;
+}
+-------------------------------------------------------------
+.pie-pagina{
+    width: 100%;
+    background-color:#c0a897;
+
+}
+.pie-pagina .grupo-1{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap:50px;
+    padding: 45px 0px;
+}
+
+main{
+    min-height: 80vh;
+}
+
+.pie-pagina .grupo-1 .box figure{
+    width: 300;
+    height: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pie-pagina .grupo-1 .box figure img{
+    width: 450px;
+}
+
+.pie-pagina .grupo-1 .box h2{
+    color: #000000;
+    margin-bottom: 25px;
+    font-size: 35px;
+    
+}
+
+.pie-pagina .grupo-1 .box p{
+    color:#46413e;
+    margin-bottom: 10px;
+}
+
+.pie-pagina .grupo-1 .red-social a{
+    display: inline-block;
+    text-decoration: none;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    color:#ffffff;
+    margin-right: 45px;
+    background-color: #46413e;
+    text-align: center;
+    transition:all 300ms ease;
+    border-radius: 10px;
+
+}
+
+.pie-pagina .grupo-1 .red-social a:hover{
+    color:#cec9c9;
+}
+
+.pie-pagina .grupo-2{
+    background-color: #96887d;
+    padding: 20px 15px;
+    text-align: center;
+    color:#000000
+}
+
+.pie-pagina .grupo-2 small{
+    font-size:15px;
+}
+
+.tarjetas{
+    margin-top: 5%;
+    margin-bottom: 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    color: #F9FAFC;
+    font-weight: 800;
+    font-size: 25px;
+}
+
+.card{
+    background-color: #c4a18e;
+    border-radius: 25px;
+    text-align: center;
+}
+.card p{
+    margin-top: 5%;
+}
+
+.carduno{
+    background-color: #e8d2c7;
+    border-radius: 25px;
+    text-align: center;
+    color: #000000;
+}
+.carduno p{
+    margin-top: 5%;
+    margin-left: 20px;
+    margin-right: 20px;
+}   
+
+.carduno img{
+    width: 170px;
+    margin-top: 20px;
+    padding-right: 5%;
+}
+
+.card2{
+    background-color: #e8d2c7;
+    border-radius: 25px;
+    text-align: center;
+    color: black;
+    width: 280px;
+    margin-right: 100px;
+} 
+
+.card2 img{
+    width: 350px;
+    margin-top: 20px;
+    margin: auto;
+}
+
+.card2 p{
+    margin-top: 5%;
+    text-align: center;
+}
+
+
+.btn-3{
+    background-color: #faceae;
+    font-size: 20px;
+    padding-top: 3%;
+    color: #FFFDFC;
+    display:block;
+    font-weight: 800;
+    border-radius: 50%;
+    width: 150px;
+    height: 45px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 15px;
+    
+}
+.btn-3:hover{
+    background-color: #fbd6bb;
+    
+}
+
+.sedes{
+    text-align: center;
+    margin-bottom: 3%;
+}
+
+.btn-2{
+    background-color: #bf8c68;
+    font-size: 20px;
+    padding-top: 3%;
+    color: #000000;
+    display:block;
+    font-weight: 800;
+    border-radius: 50%;
+    width: 150px;
+    height: 45px;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.btn-2:hover{
+    background-color:#c9a78d;
+    
+}
+
+.btn-1{
+    background-color: #faceae;
+    font-size: 20px;
+    margin:auto;
+    color: #FFFDFC;
+    display:block;
+    font-weight: 800;
+    border-radius: 50%;
+    width: 150px;
+    height: 45px;
+    text-align: center;
+    padding-top: 10px;
+}
+.btn-1:hover{
+    background-color: #e7b286d8;
+}
+.sedes h1{
+    background-color: #519189;
+    color: #ffffff;
+    border-radius: 20px;
+    font-weight: 800;
+    width: 550px;
+    height: 50px;
+    margin: auto;
+    padding-top: 5px;
+    
+}
+
+footer{
+    background-color: #c0a897;
+}
